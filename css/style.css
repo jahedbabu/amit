@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root {
+	--black: #2d2d2d;
+	--white: #fff;
+	--green: #009379;
+	--red: #ff6250;
+	--pink: #f3afa8;
+	--grey: #f3f3f3;
+	--yellow: #f7d684;
+  --font-family: "Epilogue", sans-serif;
+  --second-family: "Mulish", sans-serif;
+  --third-family: "Caveat", sans-serif;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: var(--font-family);
+}
+.container{
+    max-width: 1196px;
+    margin: auto;
+    
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+}
+header {
+    padding: 20px 0;
+}
+
+header .menu,
+header .logo {
+    width: 50%;
+}
+
+header .menu {
+    text-align: right;
+}
+
+header .menu li {
+    display: inline-block;
+}
+
+header .menu li a {
+    padding: 0 12px;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: var(--black);
+}
+ .menu li:hover > a{
+    color: var(--greeny);
+
+}
+#banner {
+    padding: 42px 0;
+}
+
+#banner .bannerImg {
+    text-align: right;
+}
+
+#banner .bannerImg,
+#banner .bannerCnt {
+    width: 50%;
+}
+
+#banner .bannerCnt h3 {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 150%;
+    color: var(--black);
+}
+
+#banner .bannerCnt h1 {
+    font-weight: 600;
+    font-size: 68px;
+    margin: 24px 0;
+    color: var(--black);
+}
+
+#banner .bannerCnt p {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: var(--black);
+    margin-bottom: 48px;
+}
+#link.group{
+    width:"20%"
+     display:block;
+     justify-content: space-between;
+    
+}
+h2{
+    display: flex;
+    justify-content: center;
+    font-family: var(--font-family);
+    font-size: large;
+    font-weight: 500;
+    color: var(--black);
+}
+h2:hover{
+    color: var(--green);
+    font-weight: 900;
+}
+.group {
+  display: flex;             
+  justify-content: space-between;    
+  align-items: center;       
+  gap: 20px;                  
+  flex-wrap: wrap;  
+  padding:42px 0 ;
+}
+
+h2{
+    padding: 24px 0;
+}
+
+
+#projectWork {
+  padding: 42px 0;
+}
+
+#projectwork .row {
+  display: flex;          
+  flex-wrap: wrap;        
+  gap: 24px;             
+  justify-content: center;
+}
+
+#last {
+  padding: 42px 24px 86px;
+  width: 1280px;
+}
+
+#last h3 {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+#last .container {
+  display: flex;          
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;              
+}
+
+.data .info{
+    width:50%
+}
+
+.data .pic {
+  margin-top: 20px;
+}
+
+.data .pic img {
+  width: 30px;
+  margin-right: 12px;
+  gap: 20px;
+}
+
+
+.info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info form {
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.info button {
+  margin-top: 10px;
+ padding: 24px 64px;
+width: 199px;
+background-color: var(--pink);
+}
+
+.info button:hover {
+  background:var(--green);
+}
+
+
